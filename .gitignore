@@ -1,15 +1,17 @@
-# Java / Spring Boot
-backend/**/target/
+
+# Backend - Java / Spring Boot
+BackEnd/**/target/
 *.class
 *.log
 
-# Node / React
-frontend/node_modules/
-frontend/dist/
+# Frontend - React / Vite
+FrontEnd/node_modules/
+FrontEnd/dist/
 
 # Environment variables
 .env
 .env.*
+!.env.example
 
 # IDE
 .idea/
